@@ -1,20 +1,16 @@
-image: julia:1.10
-
-before_script:
-  - apt-get -qq update; apt-get -y install git python3-dev python3-pip
-  - pip3 install css-html-js-minify
-    
-pages:
+deploy-pages:
+  image: julia:1.13
   stage: deploy
   script:
-    - julia --project=@. -e 'import Pkg; Pkg.instantiate();
-      using NodeJS; run(`$(npm_cmd()) install highlight.js`);
-      using Franklin;
-      optimize()'
-    - mv __site public
-  artifacts:
-    paths:
-      - public
-  only:
-    - main
-
+    - |
+      PAGES_URL="$CI_PAGES_URL" julia --project=. --startup-file=no -e '
+        using Pkg
+        Pkg.instantiate()
+        using Franklin
+        @assert optimize(; prerender=false, minify=false, clear=true,
+                         sig=true, suppress_errors=false, fail_on_warning=true)
+      '
+  pages:
+    publish: __site
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

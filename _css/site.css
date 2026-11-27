@@ -1,0 +1,15 @@
+.franklin-content .img-tiny img {
+  display: block;
+  width: 30%;
+  min-width: 8rem;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+  padding: 0;
+}
+
+@media (max-width: 25rem) {
+  .nav-main li a {
+    padding-inline: 0.75rem;
+  }
+}

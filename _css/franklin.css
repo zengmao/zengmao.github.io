@@ -5,8 +5,8 @@
 :root {
   --block-background: hsl(0, 0%, 94%);
   --output-background: hsl(0, 0%, 98%);
-  --small: 12px;
-  --normal: 15px;
+  --small: 14px;
+  --normal: 19px;
   --text-color: hsv(0, 0%, 20%);
 }
 
@@ -107,9 +107,9 @@ html {
     TITLES
 ================================================================== */
 
-.franklin-content h1 { font-size: 20px; }
-.franklin-content h2 { font-size: 18px; }
-.franklin-content h3 { font-size: 16px; }
+.franklin-content h1 { font-size: 24px; }
+.franklin-content h2 { font-size: 22px; }
+.franklin-content h3 { font-size: 20px; }
 
 .franklin-content h1,
 h2,
@@ -252,25 +252,13 @@ td {
   padding-left: 20%;
 }
 
-.franklin-content .img-tiny img {
-  width: 30%;
-  text-align: center;
-  padding-left: 30%;
-}
-
-.franklin-content .img-moretiny img {
-  width: 14%;
-  text-align: center;
-  padding-left: 38%;
-}
-
 /* ==================================================================
     KATEX
 ================================================================== */
 
 body { counter-reset: eqnum; }
 
-.katex { font-size: 1.2em !important; }
+.katex { font-size: 1em !important; }
 
 .katex-display .katex {
   /* Overwrite KaTeX settings. */
