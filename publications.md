@@ -22,7 +22,7 @@ title = "Publications | Mao Zeng"
 
 - **FIRE 7: Automatic Reduction with Modular Approach**\\
   Alexander V. Smirnov, Mao Zeng\\
-  2025 · [arXiv:2510.07150](https://arxiv.org/abs/2510.07150)
+  Comput. Phys. Commun. 325, 110200 (2026) · [arXiv:2510.07150](https://arxiv.org/abs/2510.07150) · [DOI](https://doi.org/10.1016/j.cpc.2026.110200)
 
 - **Second-Order Self-Force Potential-Region Binary Dynamics at $\mathcal O(G^5)$ in Supergravity**\\
   Zvi Bern, Enrico Herrmann, Radu Roiban, Michael S. Ruf, Alexander V. Smirnov, Vladimir A. Smirnov, Mao Zeng\\
